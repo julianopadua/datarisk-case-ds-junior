@@ -1,0 +1,16 @@
+paths:
+  data_raw: ../data
+  output: ../output
+  source: ../src
+  img: ../img
+
+files:
+  base_cadastral: base_cadastral.csv
+  base_info: base_info.csv
+  base_dev: base_pagamentos_desenvolvimento.csv
+  base_test: base_pagamentos_teste.csv
+  submission: submissao_case.csv
+
+
+
+
